@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mkholo Ecosystem</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #87CEEB, #B0E0E6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .logo {
+      width: 250px;
+      height: auto;
+      margin-bottom: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #1B1B1B;
+      margin-bottom: 50px;
+      max-width: 900px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      width: 100%;
+      max-width: 1200px;
+      margin-bottom: 50px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 25px;
+      padding: 30px 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .service-card i {
+      font-size: 50px;
+      color: #6a0dad;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #1B1B1B;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .enter-button {
+      padding: 18px 60px;
+      font-size: 1.5rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 20px;
+      background-color: #6a0dad;
+      color: white;
+      cursor: pointer;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .enter-button:hover {
+      background-color: #5900cc;
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    h1, .service-card, .enter-button {
+      opacity: 0;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h1 { animation-delay: 0.3s; }
+    .service-card:nth-child(1) { animation-delay: 0.6s; }
+    .service-card:nth-child(2) { animation-delay: 0.8s; }
+    .service-card:nth-child(3) { animation-delay: 1s; }
+    .service-card:nth-child(4) { animation-delay: 1.2s; }
+    .enter-button { animation-delay: 1.5s; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+
+  </style>
+</head>
+<body>
+
+  <img src="mkholo.png" alt="Mkholo Ecosystem Logo" class="logo">
+  <h1>Welcome to Mkholo Ecosystem: Your Gateway to Construction, Mining, Road, and Agricultural Technology</h1>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <i class="fas fa-hard-hat"></i>
+      <h3>Construction Technology</h3>
+      <p>Modern building and road construction solutions with innovative machinery and techniques for infrastructure development.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fas fa-pickaxe"></i>
+      <h3>Mining Technology</h3>
+      <p>Advanced mining tools and tech for safe, efficient extraction and processing of minerals with cutting-edge solutions.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fas fa-road"></i>
+      <h3>Road Construction</h3>
+      <p>High-quality road and highway construction technology to support transport, logistics, and urban development.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fas fa-seedling"></i>
+      <h3>Agricultural Technology</h3>
+      <p>Smart agricultural solutions including mechanization, irrigation, and crop management for modern farming efficiency.</p>
+    </div>
+  </div>
+
+  <button class="enter-button" onclick="location.href='landing.html'">Enter</button>
+
+</body>
+</html>
